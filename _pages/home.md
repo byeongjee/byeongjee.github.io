@@ -1,14 +1,28 @@
 ---
 permalink: /
-author_profile: true
-title: "About"
 ---
 
+<div class="intro">
+<div class="text" markdown="1">
+
+# Byeongjee Kang
 
 I am a Software Engineering PhD student at Carnegie Mellon University
 advised by [Prof. Limin Jia](https://www.andrew.cmu.edu/user/liminjia/).
 I develop programming languages and compilers for writing safe and efficient
 programs on heterogeneous, resource-constrained devices.
+
+byeongjee (at) cmu.edu<br>
+[CV](https://byeongjee.me/assets/cv.pdf) &nbsp;/&nbsp;
+[GitHub](https://github.com/byeongjee) &nbsp;/&nbsp;
+[Google Scholar](https://scholar.google.co.kr/citations?user=HBce5soAAAAJ&hl=en) &nbsp;/&nbsp;
+[LinkedIn](https://www.linkedin.com/in/byeongjee-kang-b883441a1/) &nbsp;/&nbsp;
+[Medium](https://medium.com/@byeongjee)
+{: .links}
+
+</div>
+<div class="photo"><img src="/assets/images/avatar.jpg" alt="Byeongjee Kang"></div>
+</div>
 
 
 ## Publications

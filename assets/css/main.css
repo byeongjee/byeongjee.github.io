@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Lato, Verdana, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000;
+  background: #fff;
+}
+
+a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: #f09228;
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 8px 0 40px;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+}
+
+.intro .text {
+  flex: 0 0 63%;
+  padding: 2.5%;
+}
+
+.intro .photo {
+  flex: 0 0 37%;
+  padding: 2.5%;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+  margin: 0 0 14px;
+}
+
+.links {
+  text-align: center;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0;
+  padding: 24px 20px 4px;
+}
+
+.page > p {
+  margin: 0;
+  padding: 8px 20px;
+}
+
+.page > ul {
+  margin: 8px 0;
+  padding: 0 20px 0 44px;
+}
+
+.page > ul li {
+  margin: 5px 0;
+}
+
+.page > ul em {
+  white-space: nowrap;
+}
+
+.bibliography {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bib-entry {
+  padding: 10px 20px;
+}
+
+.bib-title {
+  font-weight: 700;
+}
+
+.bib-note {
+  color: red;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .intro {
+    flex-direction: column-reverse;
+  }
+
+  .intro .text {
+    flex: auto;
+  }
+
+  .intro .photo {
+    flex: auto;
+    width: 60%;
+  }
+}

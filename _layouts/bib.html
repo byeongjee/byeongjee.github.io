@@ -3,26 +3,19 @@
 
 <div class="bib-entry">
   {% if entry.url %}
-  <p class="bib-title">
-    <a href="{{ entry.url }}" target="_blank">{{ entry.title }}</a>
-  </p>
+  <a class="bib-title" href="{{ entry.url }}" target="_blank">{{ entry.title }}</a>
   {% else %}
-  <p class="bib-title bib-title-plain">{{ entry.title }}</p>
+  <span class="bib-title">{{ entry.title }}</span>
   {% endif %}
-  <p class="bib-authors">
-    {{ entry.authors |replace_first: 'Byeongjee Kang', '<b>Byeongjee Kang</b>'
-    }}
-  </p>
-  <p class="bib-venue">
-    {% if entry.venue %}
-    {{ entry.venue }}, {{ entry.year }}
-    {% else %}
-    {{ entry.year }}
-    {% endif %}
-    {% if entry.status %}({{ entry.status }}){% endif %}
-    {% if entry.code %}
-    <a class="bib-code" href="{{ entry.code }}" target="_blank">[code]</a>
-    {% endif %}
-  </p>
-  {% if entry.note %}<p class="bib-note">{{ entry.note }}</p>{% endif %}
+  <br>
+  {{ entry.authors | replace_first: 'Byeongjee Kang', '<strong>Byeongjee Kang</strong>' }}
+  <br>
+  <em>{% if entry.venue %}{{ entry.venue }}, {% endif %}{{ entry.year }}{% if entry.status %} ({{ entry.status }}){% endif %}</em>
+  {% if entry.note %}<span class="bib-note">({{ entry.note }})</span>{% endif %}
+  {% if entry.url or entry.code %}
+  <br>
+  {% if entry.url %}<a href="{{ entry.url }}" target="_blank">paper</a>{% endif %}
+  {% if entry.url and entry.code %}/{% endif %}
+  {% if entry.code %}<a href="{{ entry.code }}" target="_blank">code</a>{% endif %}
+  {% endif %}
 </div>

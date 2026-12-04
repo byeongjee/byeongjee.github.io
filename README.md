@@ -1,6 +1,6 @@
 # byeongjee.github.io
 
-Personal homepage, built with Jekyll and the Minimal Mistakes theme.
+Personal homepage, built with Jekyll.
 
 ## Setup
 
