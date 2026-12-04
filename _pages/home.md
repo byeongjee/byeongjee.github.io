@@ -52,12 +52,6 @@ byeongjee (at) cmu.edu<br>
 
 See my [CV](https://byeongjee.me/assets/cv.pdf) for more information.
 
-## Ongoing Research Projects
-- **Automatic Program Rescaling and Migration**: Programming language and runtime
-support for automatically rescaling programs for resource-constrained systems
-- **Probabilistic Modeling and Analysis Tools for Intermittent System**:
-Probabilistic modeling of resource usage in intermittent systems
-
 ## Software
 - [**Bao**](https://github.com/byeongjee/bao): LLVM toolchain that instruments
 programs for batteryless devices by solving a mixed-integer linear program
