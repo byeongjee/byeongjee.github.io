@@ -54,12 +54,7 @@ a:focus {
 h1 {
   font-size: 32px;
   font-weight: 400;
-  text-align: center;
   margin: 0 0 14px;
-}
-
-.links {
-  text-align: center;
 }
 
 h2 {

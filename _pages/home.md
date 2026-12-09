@@ -18,7 +18,6 @@ byeongjee (at) cmu.edu<br>
 [Google Scholar](https://scholar.google.co.kr/citations?user=HBce5soAAAAJ&hl=en) &nbsp;/&nbsp;
 [LinkedIn](https://www.linkedin.com/in/byeongjee-kang-b883441a1/) &nbsp;/&nbsp;
 [Medium](https://medium.com/@byeongjee)
-{: .links}
 
 </div>
 <div class="photo"><img src="/assets/images/avatar.jpg" alt="Byeongjee Kang"></div>
